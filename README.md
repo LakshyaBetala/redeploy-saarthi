@@ -1,4 +1,6 @@
-# 🧠 Saarthi — Bharat: AI Voice Assistant for the Visually Impaired
+# Saarthi deployment
+
+[Web app](app/) · [Python entry point](main.py) · [Modules](modules/)
 
 **Saarthi** is an AI-powered voice assistant project with a vision — helping visually impaired users navigate and interact with the world using voice commands, real-time object detection, emotion analysis, and web tools.
 
